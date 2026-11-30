@@ -32,18 +32,18 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "34893545",
       "sourceURL": "https://www.idealista.pt/imovel/34893545/",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "unavailable",
       "error": "robots HTTP 403",
       "httpStatus": null
     },
     "availability": {
       "status": "unverified",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.idealista.pt/imovel/34893545/",
       "evidence": "robots HTTP 403"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "35315415",
@@ -75,18 +75,18 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "35315415",
       "sourceURL": "https://www.idealista.pt/imovel/35315415/",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "unavailable",
       "error": "robots HTTP 403",
       "httpStatus": null
     },
     "availability": {
       "status": "unverified",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.idealista.pt/imovel/35315415/",
       "evidence": "robots HTTP 403"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "34997193",
@@ -119,18 +119,18 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "34997193",
       "sourceURL": "https://www.idealista.pt/imovel/34997193/",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "unavailable",
       "error": "robots HTTP 403",
       "httpStatus": null
     },
     "availability": {
       "status": "unverified",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.idealista.pt/imovel/34997193/",
       "evidence": "robots HTTP 403"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "35075003",
@@ -162,18 +162,18 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "35075003",
       "sourceURL": "https://www.idealista.pt/imovel/35075003/",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "unavailable",
       "error": "robots HTTP 403",
       "httpStatus": null
     },
     "availability": {
       "status": "unverified",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.idealista.pt/imovel/35075003/",
       "evidence": "robots HTTP 403"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "35098754",
@@ -205,18 +205,18 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "35098754",
       "sourceURL": "https://www.idealista.pt/imovel/35098754/",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "unavailable",
       "error": "robots HTTP 403",
       "httpStatus": null
     },
     "availability": {
       "status": "unverified",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.idealista.pt/imovel/35098754/",
       "evidence": "robots HTTP 403"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "35001171",
@@ -249,18 +249,18 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "35001171",
       "sourceURL": "https://www.idealista.pt/imovel/35001171/",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "unavailable",
       "error": "robots HTTP 403",
       "httpStatus": null
     },
     "availability": {
       "status": "unverified",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.idealista.pt/imovel/35001171/",
       "evidence": "robots HTTP 403"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "35297875",
@@ -293,18 +293,18 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "35297875",
       "sourceURL": "https://www.idealista.pt/imovel/35297875/",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "unavailable",
       "error": "robots HTTP 403",
       "httpStatus": null
     },
     "availability": {
       "status": "unverified",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.idealista.pt/imovel/35297875/",
       "evidence": "robots HTTP 403"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "34417056",
@@ -337,18 +337,18 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "34417056",
       "sourceURL": "https://www.idealista.pt/imovel/34417056/",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "unavailable",
       "error": "robots HTTP 403",
       "httpStatus": null
     },
     "availability": {
       "status": "unverified",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.idealista.pt/imovel/34417056/",
       "evidence": "robots HTTP 403"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "33408663",
@@ -381,18 +381,18 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "33408663",
       "sourceURL": "https://www.idealista.pt/imovel/33408663/",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "unavailable",
       "error": "robots HTTP 403",
       "httpStatus": null
     },
     "availability": {
       "status": "unverified",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.idealista.pt/imovel/33408663/",
       "evidence": "robots HTTP 403"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-8740d5893e2062",
@@ -401,7 +401,7 @@ const HouseCatalog = [
     "area": 270.89,
     "sourceURL": "https://nestenn.pt/moradia-por-recuperar-em-papagovas-ref-1860",
     "firstSeen": "2026-10-02T08:17:47Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-02",
     "reference": "N115LNH816",
     "history": [
@@ -781,6 +781,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / nestenn",
         "contentHash": "389e6fe4ed41dbbc6db3ac3afb1943d4476782c50549f8b5fcc4834ec56e4765"
+      },
+      {
+        "price": 275000.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / nestenn",
+        "contentHash": "981ce912b5b38febfc0fa7b06e85ef1c0c85e2863feeaae3b1bd7dd624f11432"
       }
     ],
     "notes": "",
@@ -804,17 +810,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-8740d5893e2062",
       "sourceURL": "https://nestenn.pt/moradia-por-recuperar-em-papagovas-ref-1860",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://nestenn.pt/moradia-por-recuperar-em-papagovas-ref-1860",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-b69d38ead3ce45",
@@ -823,7 +829,7 @@ const HouseCatalog = [
     "area": 90.0,
     "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t2-3-piso-para-remodelar-localizado-perto-do-centro-de-setubal/23644467",
     "firstSeen": "2026-10-02T20:32:01Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-02",
     "reference": null,
     "history": [
@@ -1161,6 +1167,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / schema",
         "contentHash": "f5bc8265f3fa9b855be007c7084228fbe70397124e397c7e060366c713568645"
+      },
+      {
+        "price": 187000.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / schema",
+        "contentHash": "698a931f7a4fbd128f08430a263994c17efcbf050b4d4af8d81a0095cee21c4c"
       }
     ],
     "notes": "",
@@ -1186,17 +1198,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-b69d38ead3ce45",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t2-3-piso-para-remodelar-localizado-perto-do-centro-de-setubal/23644467",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t2-3-piso-para-remodelar-localizado-perto-do-centro-de-setubal/23644467",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-ef0fa5902642d0",
@@ -1205,7 +1217,7 @@ const HouseCatalog = [
     "area": 360.0,
     "sourceURL": "https://www.oestesolucoes.com.pt/imovel/casa-antiga-para-recuperar-centro-historico-da-lourinha/21479661",
     "firstSeen": "2026-10-02T20:32:01Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-02",
     "reference": null,
     "history": [
@@ -1537,6 +1549,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / schema",
         "contentHash": "a3323bc2ce6af6f58d9497c97d57698ef130832f4d53f8549223016828bdc820"
+      },
+      {
+        "price": 185000.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / schema",
+        "contentHash": "ab2acf0a2ecf957ce0c7dc2c334f5d59d4be148f5f68390ec259a83cc19d746b"
       }
     ],
     "notes": "",
@@ -1561,17 +1579,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-ef0fa5902642d0",
       "sourceURL": "https://www.oestesolucoes.com.pt/imovel/casa-antiga-para-recuperar-centro-historico-da-lourinha/21479661",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.oestesolucoes.com.pt/imovel/casa-antiga-para-recuperar-centro-historico-da-lourinha/21479661",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-ffb2a0d439593f",
@@ -1580,7 +1598,7 @@ const HouseCatalog = [
     "area": 483.0,
     "sourceURL": "https://www.oestesolucoes.com.pt/imovel/casa-para-reabilitar-na-zona-historica-da-lourinha/22126165",
     "firstSeen": "2026-10-02T20:32:01Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-02",
     "reference": null,
     "history": [
@@ -1906,6 +1924,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / schema",
         "contentHash": "c44ec7d3fba0ed9988d4b0fda40d3ab0780f10c6b6756b56a536d4637fb4b4fc"
+      },
+      {
+        "price": 650000.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / schema",
+        "contentHash": "23143c831009834b66a7e605a27cece8022108ab96277b2ca646b3e64d39eff9"
       }
     ],
     "notes": "",
@@ -1930,17 +1954,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-ffb2a0d439593f",
       "sourceURL": "https://www.oestesolucoes.com.pt/imovel/casa-para-reabilitar-na-zona-historica-da-lourinha/22126165",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.oestesolucoes.com.pt/imovel/casa-para-reabilitar-na-zona-historica-da-lourinha/22126165",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-9af91680c31c20",
@@ -1949,7 +1973,7 @@ const HouseCatalog = [
     "area": 61.0,
     "sourceURL": "https://www.medipred.pt/imovel/apartamento-t1-baixa-da-banheira/24448450",
     "firstSeen": "2026-10-02T20:32:01Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-02",
     "reference": "MTJU7171",
     "history": [
@@ -2287,6 +2311,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / schema",
         "contentHash": "1224b23ec9cc8181d626953a7a7977573a074acb4e7199b16ef66e03612ffd7b"
+      },
+      {
+        "price": 172500.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / schema",
+        "contentHash": "89a4663fe17bbe83ee32bf9f07d5f344cf271e060d9c5ddd70252bc249491224"
       }
     ],
     "notes": "",
@@ -2311,17 +2341,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-9af91680c31c20",
       "sourceURL": "https://www.medipred.pt/imovel/apartamento-t1-baixa-da-banheira/24448450",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.medipred.pt/imovel/apartamento-t1-baixa-da-banheira/24448450",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-4955fb7adfc811",
@@ -2330,7 +2360,7 @@ const HouseCatalog = [
     "area": 160.0,
     "sourceURL": "https://www.ptcasas.pt/imovel/moradia-t2-para-recuperar-em-dagorda-cadaval/25787966",
     "firstSeen": "2026-10-02T20:32:01Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-02",
     "reference": null,
     "history": [
@@ -2584,6 +2614,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / schema",
         "contentHash": "bb517bcd475bca12d6293d2d4ddd4f98e93d8f0b1a897660449eb7639c89b19e"
+      },
+      {
+        "price": 130000.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / schema",
+        "contentHash": "d40076aea0cc9e185de2111e4b2e81b4f73cd2bae35cb028aa47cef3c826be96"
       }
     ],
     "notes": "",
@@ -2609,17 +2645,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-4955fb7adfc811",
       "sourceURL": "https://www.ptcasas.pt/imovel/moradia-t2-para-recuperar-em-dagorda-cadaval/25787966",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.ptcasas.pt/imovel/moradia-t2-para-recuperar-em-dagorda-cadaval/25787966",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-f53b139753f70a",
@@ -2628,7 +2664,7 @@ const HouseCatalog = [
     "area": 170.0,
     "sourceURL": "https://www.medipred.pt/imovel/ruina-com-170-m2-em-terreno-com-460-m2-arneiros-ventosa-tvd/25381290",
     "firstSeen": "2026-10-02T20:36:20Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-02",
     "reference": "MTM6880C",
     "history": [
@@ -2960,6 +2996,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / schema",
         "contentHash": "b16496d83a3173e877e2ed8a83091b6d11710830b7541b6832fa71bc7982ae45"
+      },
+      {
+        "price": 63000.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / schema",
+        "contentHash": "9d142f749b62820e1cdfd45e4e2c37b10453113fd3e2c3ceb074e5708f99c0dd"
       }
     ],
     "notes": "",
@@ -2986,17 +3028,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-f53b139753f70a",
       "sourceURL": "https://www.medipred.pt/imovel/ruina-com-170-m2-em-terreno-com-460-m2-arneiros-ventosa-tvd/25381290",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.medipred.pt/imovel/ruina-com-170-m2-em-terreno-com-460-m2-arneiros-ventosa-tvd/25381290",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z",
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "alternateSources": [
       "https://www.medipred.pt/imovel/ruina-com-170-m2-em-terreno-com-940-m2-arneiros-ventosa-tvd/24803498"
     ]
@@ -3008,7 +3050,7 @@ const HouseCatalog = [
     "area": 160.0,
     "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t3-com-3-parqueamentos-necessita-algumas-remodelacoes-perto-estacao-fertagus/23499159",
     "firstSeen": "2026-10-02T20:40:29Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-02",
     "reference": null,
     "history": [
@@ -3340,6 +3382,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / schema",
         "contentHash": "7fa320fbd47be129158b106f3cb4b6475521611c4d9c0e51e577a75add173ae9"
+      },
+      {
+        "price": 319000.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / schema",
+        "contentHash": "8424060d4d9f89ef7b4778a9f21499e5ff2169099c38256f79f41fda1f8cab56"
       }
     ],
     "notes": "",
@@ -3364,17 +3412,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-ff59b536e95a24",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t3-com-3-parqueamentos-necessita-algumas-remodelacoes-perto-estacao-fertagus/23499159",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t3-com-3-parqueamentos-necessita-algumas-remodelacoes-perto-estacao-fertagus/23499159",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-3236bb99cb0817",
@@ -3626,16 +3674,18 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-3236bb99cb0817",
       "sourceURL": "https://www.ptcasas.pt/imovel/moradia-com-anexo-e-logradouro/26412145",
-      "checkedAt": "2026-11-29T16:58:09Z",
-      "status": "observed"
+      "checkedAt": "2026-11-30T21:28:30Z",
+      "status": "unavailable",
+      "error": "\u003curlopen error timed out>",
+      "httpStatus": null
     },
     "availability": {
-      "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "status": "unverified",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.ptcasas.pt/imovel/moradia-com-anexo-e-logradouro/26412145",
-      "evidence": "Advert page fetched and parsed; seller confirmation still required"
+      "evidence": "\u003curlopen error timed out>"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z",
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z",
     "publishedObservedAt": "2026-11-29T16:58:09Z"
   },
   {
@@ -3645,7 +3695,7 @@ const HouseCatalog = [
     "area": 80.0,
     "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t2-2-piso-a-necessitar-de-algumas-obras-no-centro-do-carregado/24521303",
     "firstSeen": "2026-10-03T12:36:10Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-03",
     "reference": null,
     "history": [
@@ -3971,6 +4021,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / schema",
         "contentHash": "879b7018225309b92b7c4e0c57f9805110392683f920dd85dc03417e851e4a73"
+      },
+      {
+        "price": 225000.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / schema",
+        "contentHash": "a704841f60db53631a84655570716b08d7082479816918bb575767ed0184a095"
       }
     ],
     "notes": "",
@@ -3995,17 +4051,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-e280d888355ce7",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t2-2-piso-a-necessitar-de-algumas-obras-no-centro-do-carregado/24521303",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t2-2-piso-a-necessitar-de-algumas-obras-no-centro-do-carregado/24521303",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-c6bc4d69f61226",
@@ -4014,7 +4070,7 @@ const HouseCatalog = [
     "area": 185.0,
     "sourceURL": "https://www.medipred.pt/imovel/lote-de-329-m-com-moradia-para-recuperar-sao-sebastiao-de-guerreiros-loures/25813712",
     "firstSeen": "2026-10-03T12:36:10Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-03",
     "reference": "MJM6991",
     "history": [
@@ -4340,6 +4396,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / schema",
         "contentHash": "d3d9b54f6a0629f2ae3d0044957b6b871e16ba995b96aab8beaea181e0c8574b"
+      },
+      {
+        "price": 350000.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / schema",
+        "contentHash": "64ceda63b04a5d592076a41f771d1068fa8f7fa53b3b2b4bcc11d7b42dfe408a"
       }
     ],
     "notes": "",
@@ -4364,17 +4426,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-c6bc4d69f61226",
       "sourceURL": "https://www.medipred.pt/imovel/lote-de-329-m-com-moradia-para-recuperar-sao-sebastiao-de-guerreiros-loures/25813712",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.medipred.pt/imovel/lote-de-329-m-com-moradia-para-recuperar-sao-sebastiao-de-guerreiros-loures/25813712",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-8a641948b7f57d",
@@ -4383,7 +4445,7 @@ const HouseCatalog = [
     "area": 243.2,
     "sourceURL": "https://www.acertosemedidas.pt/imovel/moradia-t4-lourinha/26303232",
     "firstSeen": "2026-10-05T16:04:24Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-05",
     "reference": null,
     "history": [
@@ -4697,6 +4759,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / schema",
         "contentHash": "80b63da60155681d017e657faf81f77eb5116287063daa0d1e51c08f4dbd007b"
+      },
+      {
+        "price": 330000.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / schema",
+        "contentHash": "0553517dfec74e1ba99f244bd8d37ab2b1b005dd2ba703a01701d3c096d93a5e"
       }
     ],
     "notes": "",
@@ -4721,17 +4789,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-8a641948b7f57d",
       "sourceURL": "https://www.acertosemedidas.pt/imovel/moradia-t4-lourinha/26303232",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.acertosemedidas.pt/imovel/moradia-t4-lourinha/26303232",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-493114487939b7",
@@ -4740,7 +4808,7 @@ const HouseCatalog = [
     "area": 70.0,
     "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t3-2-piso-a-necessitar-de-obras-gerais-perto-do-metro-do-laranjeiro/24639485",
     "firstSeen": "2026-10-05T16:04:24Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-05",
     "reference": null,
     "history": [
@@ -5054,6 +5122,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / schema",
         "contentHash": "706048392d1bdeeaac795a1040e498374b021a438dbb5d5fd989ab65422e4beb"
+      },
+      {
+        "price": 225000.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / schema",
+        "contentHash": "2c7dc0c38aa3b424c089102a275ea4115805cfccdf593e1ce8bd1278e7c3e9f5"
       }
     ],
     "notes": "",
@@ -5078,17 +5152,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-493114487939b7",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t3-2-piso-a-necessitar-de-obras-gerais-perto-do-metro-do-laranjeiro/24639485",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t3-2-piso-a-necessitar-de-obras-gerais-perto-do-metro-do-laranjeiro/24639485",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-b56f3e87368cc2",
@@ -5097,7 +5171,7 @@ const HouseCatalog = [
     "area": 80.0,
     "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t3-3-piso-a-necessitar-de-obras-localizado-perto-da-estacao-comboios-da-amadora/24425675",
     "firstSeen": "2026-10-05T16:04:24Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-05",
     "reference": null,
     "history": [
@@ -5411,6 +5485,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / schema",
         "contentHash": "a1de70b21cc2f0db875dd8d1c4502a7acc1fc2096e9fb7cd47064365bf264696"
+      },
+      {
+        "price": 270000.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / schema",
+        "contentHash": "8aefa7b3a46f3ddc66ed0de939cba39bf7b655ac74284d39feba70774124499e"
       }
     ],
     "notes": "",
@@ -5435,17 +5515,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-b56f3e87368cc2",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t3-3-piso-a-necessitar-de-obras-localizado-perto-da-estacao-comboios-da-amadora/24425675",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t3-3-piso-a-necessitar-de-obras-localizado-perto-da-estacao-comboios-da-amadora/24425675",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-c18a272379c393",
@@ -5454,7 +5534,7 @@ const HouseCatalog = [
     "area": 260.9,
     "sourceURL": "https://www.oestesolucoes.com.pt/imovel/moradia-t3-no-concelho-de-torres-vedras/24909183",
     "firstSeen": "2026-10-06T14:15:42Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-06",
     "reference": null,
     "history": [
@@ -5756,6 +5836,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / schema",
         "contentHash": "c9c4de87f4797c5baa05a44179e89c19e2174ea69b8e7399fcb300674ba071be"
+      },
+      {
+        "price": 350000.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / schema",
+        "contentHash": "c786bae6f6ce8175138a37b143b9140cf01309882b78f391857ea380f3128a86"
       }
     ],
     "notes": "",
@@ -5780,17 +5866,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-c18a272379c393",
       "sourceURL": "https://www.oestesolucoes.com.pt/imovel/moradia-t3-no-concelho-de-torres-vedras/24909183",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.oestesolucoes.com.pt/imovel/moradia-t3-no-concelho-de-torres-vedras/24909183",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-4d7d2e2da9cb5d",
@@ -5963,19 +6049,19 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-4d7d2e2da9cb5d",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/moradia-t2-2-para-reabilitar-com-excelente-exposicao-solar-e-localizacao-privilegiada-exclusivo-west/24804378",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "unavailable",
-      "error": "robots unavailable: \u003curlopen error [Errno 111] Connection refused>",
+      "error": "robots unavailable: \u003curlopen error timed out>",
       "httpStatus": null
     },
     "publishedObservedAt": "2026-11-28T16:55:34Z",
     "availability": {
       "status": "unverified",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/moradia-t2-2-para-reabilitar-com-excelente-exposicao-solar-e-localizacao-privilegiada-exclusivo-west/24804378",
-      "evidence": "robots unavailable: \u003curlopen error [Errno 111] Connection refused>"
+      "evidence": "robots unavailable: \u003curlopen error timed out>"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-46ccc2bc2a8170",
@@ -6082,18 +6168,18 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-46ccc2bc2a8170",
       "sourceURL": "https://www.medipred.pt/imovel/apartamento-t3-em-remodelacao-barreiro/26674016",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "needs-review",
       "error": "Structured listing URL does not match requested advert"
     },
     "publishedObservedAt": "2026-10-21T12:58:06Z",
     "availability": {
       "status": "unverified",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.medipred.pt/imovel/apartamento-t3-em-remodelacao-barreiro/26674016",
       "evidence": "Structured listing URL does not match requested advert"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z",
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z",
     "alternateSources": [
       "https://www.medipred.pt/imovel/apartamento-t3-totalmente-remodelado-barreiro/26674016"
     ]
@@ -6209,9 +6295,9 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-500ffe769d43d9",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/moradia-t3-terrea-na-encarnacao-vista-campo-desafogada-terreno-1117m/25960536",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "unavailable",
-      "error": "robots unavailable: \u003curlopen error [Errno 111] Connection refused>",
+      "error": "robots unavailable: \u003curlopen error timed out>",
       "httpStatus": null
     },
     "publishedObservedAt": "2026-11-09T18:50:53Z",
@@ -6221,7 +6307,7 @@ const HouseCatalog = [
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/moradia-t3-terrea-na-encarnacao-vista-campo-desafogada-terreno-1117m/25960536",
       "evidence": "Advert HTTP 410"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-1e997b94b3b2d5",
@@ -6230,7 +6316,7 @@ const HouseCatalog = [
     "area": 84.0,
     "sourceURL": "https://www.medipred.pt/imovel/apartamento-t3-totalmente-remodelado-centro-de-odivelas/26804814",
     "firstSeen": "2026-10-21T12:58:06Z",
-    "lastObserved": "2026-11-29T16:58:09Z",
+    "lastObserved": "2026-11-30T21:28:30Z",
     "researchedAt": "2026-10-21",
     "reference": "MJU10046",
     "history": [
@@ -6454,6 +6540,12 @@ const HouseCatalog = [
         "at": "2026-11-29T16:58:09Z",
         "method": "public-page / schema",
         "contentHash": "8e9b5bcdb6828e664308e7ae07facfda4c969ab7cbd9e762725df46e64304641"
+      },
+      {
+        "price": 335000.0,
+        "at": "2026-11-30T21:28:30Z",
+        "method": "public-page / schema",
+        "contentHash": "1cd8b93ade10e2baacc3f42b0449dfdce112c28071e02c4a84319e83711efc42"
       }
     ],
     "notes": "",
@@ -6478,17 +6570,17 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-1e997b94b3b2d5",
       "sourceURL": "https://www.medipred.pt/imovel/apartamento-t3-totalmente-remodelado-centro-de-odivelas/26804814",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "observed"
     },
-    "publishedObservedAt": "2026-11-29T16:58:09Z",
+    "publishedObservedAt": "2026-11-30T21:28:30Z",
     "availability": {
       "status": "advert-live",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.medipred.pt/imovel/apartamento-t3-totalmente-remodelado-centro-de-odivelas/26804814",
       "evidence": "Advert page fetched and parsed; seller confirmation still required"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-e1d673c826ac6e",
@@ -6655,18 +6747,18 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-e1d673c826ac6e",
       "sourceURL": "https://www.medipred.pt/imovel/apartamento-t1-com-quintal-totalmente-remodelado-barreiro/26840990",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "needs-review",
       "error": "Structured listing URL does not match requested advert"
     },
     "publishedObservedAt": "2026-11-17T17:38:55Z",
     "availability": {
       "status": "unverified",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.medipred.pt/imovel/apartamento-t1-com-quintal-totalmente-remodelado-barreiro/26840990",
       "evidence": "Structured listing URL does not match requested advert"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-22cde4cfed9672",
@@ -6744,19 +6836,19 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-22cde4cfed9672",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/armazem-para-recuperacao-total-em-carvalhal-cheleiros-mafra/26770526",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "unavailable",
-      "error": "robots unavailable: \u003curlopen error [Errno 111] Connection refused>",
+      "error": "robots unavailable: \u003curlopen error timed out>",
       "httpStatus": null
     },
     "publishedObservedAt": "2026-11-28T16:55:34Z",
     "availability": {
       "status": "unverified",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/armazem-para-recuperacao-total-em-carvalhal-cheleiros-mafra/26770526",
-      "evidence": "robots unavailable: \u003curlopen error [Errno 111] Connection refused>"
+      "evidence": "robots unavailable: \u003curlopen error timed out>"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   },
   {
     "id": "agency-569611b3c8ecdc",
@@ -6803,19 +6895,19 @@ const HouseCatalog = [
     "sourceCheck": {
       "id": "agency-569611b3c8ecdc",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/loja-comercial-e-adega-para-recuperar-exclusivo-west-life-azueira-caneira-nova/26350080",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "status": "unavailable",
-      "error": "robots unavailable: \u003curlopen error [Errno 111] Connection refused>",
+      "error": "robots unavailable: \u003curlopen error timed out>",
       "httpStatus": null
     },
     "publishedObservedAt": "2026-11-28T16:55:34Z",
     "availability": {
       "status": "unverified",
-      "checkedAt": "2026-11-29T16:58:09Z",
+      "checkedAt": "2026-11-30T21:28:30Z",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/loja-comercial-e-adega-para-recuperar-exclusivo-west-life-azueira-caneira-nova/26350080",
-      "evidence": "robots unavailable: \u003curlopen error [Errno 111] Connection refused>"
+      "evidence": "robots unavailable: \u003curlopen error timed out>"
     },
-    "availabilityCheckedAt": "2026-11-29T16:58:09Z"
+    "availabilityCheckedAt": "2026-11-30T21:28:30Z"
   }
 ];
 if(typeof module!=='undefined')module.exports=HouseCatalog;
