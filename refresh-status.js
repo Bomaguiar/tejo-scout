@@ -1,7 +1,7 @@
 'use strict';
 const RefreshStatus = {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-15T05:14:30Z",
+  "checkedAt": "2026-12-16T03:46:04Z",
   "mode": "github-actions",
   "schedule": "Daily at 08:17 Europe/Lisbon",
   "existingAttempted": 98,
@@ -10,14 +10,14 @@ const RefreshStatus = {
   "needsReview": 1,
   "newListings": 0,
   "priceChanges": [],
-  "lastSuccessfulScan": "2026-12-15T05:14:30Z",
+  "lastSuccessfulScan": "2026-12-16T03:46:04Z",
   "lastSuccessfulContentUpdate": "2026-12-15T05:14:30Z",
   "coverage": "Bounded public agency pages and sitemaps; incomplete coverage. Failed/blocked pages retain last good data. Advertised availability, sea views and permissions are not independently verified.",
   "records": [
     {
       "id": "33408663",
       "sourceURL": "https://www.idealista.pt/imovel/33408663/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -25,7 +25,7 @@ const RefreshStatus = {
     {
       "id": "34417056",
       "sourceURL": "https://www.idealista.pt/imovel/34417056/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -33,7 +33,7 @@ const RefreshStatus = {
     {
       "id": "34893545",
       "sourceURL": "https://www.idealista.pt/imovel/34893545/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -41,7 +41,7 @@ const RefreshStatus = {
     {
       "id": "34997193",
       "sourceURL": "https://www.idealista.pt/imovel/34997193/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -49,7 +49,7 @@ const RefreshStatus = {
     {
       "id": "35001171",
       "sourceURL": "https://www.idealista.pt/imovel/35001171/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -57,7 +57,7 @@ const RefreshStatus = {
     {
       "id": "35075003",
       "sourceURL": "https://www.idealista.pt/imovel/35075003/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -65,7 +65,7 @@ const RefreshStatus = {
     {
       "id": "35098754",
       "sourceURL": "https://www.idealista.pt/imovel/35098754/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -73,7 +73,7 @@ const RefreshStatus = {
     {
       "id": "35297875",
       "sourceURL": "https://www.idealista.pt/imovel/35297875/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -81,7 +81,7 @@ const RefreshStatus = {
     {
       "id": "35315415",
       "sourceURL": "https://www.idealista.pt/imovel/35315415/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -89,79 +89,79 @@ const RefreshStatus = {
     {
       "id": "agency-1e997b94b3b2d5",
       "sourceURL": "https://www.medipred.pt/imovel/apartamento-t3-totalmente-remodelado-centro-de-odivelas/26804814",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-22cde4cfed9672",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/armazem-para-recuperacao-total-em-carvalhal-cheleiros-mafra/26770526",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-3236bb99cb0817",
       "sourceURL": "https://www.ptcasas.pt/imovel/moradia-com-anexo-e-logradouro/26412145",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-46ccc2bc2a8170",
       "sourceURL": "https://www.medipred.pt/imovel/apartamento-t3-em-remodelacao-barreiro/26674016",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-493114487939b7",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t3-2-piso-a-necessitar-de-obras-gerais-perto-do-metro-do-laranjeiro/24639485",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-4955fb7adfc811",
       "sourceURL": "https://www.ptcasas.pt/imovel/moradia-t2-para-recuperar-em-dagorda-cadaval/25787966",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-4d7d2e2da9cb5d",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/moradia-t2-2-para-reabilitar-com-excelente-exposicao-solar-e-localizacao-privilegiada-exclusivo-west/24804378",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-500ffe769d43d9",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/moradia-t3-terrea-na-encarnacao-vista-campo-desafogada-terreno-1117m/25960536",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-569611b3c8ecdc",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/loja-comercial-e-adega-para-recuperar-exclusivo-west-life-azueira-caneira-nova/26350080",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-8740d5893e2062",
       "sourceURL": "https://nestenn.pt/moradia-por-recuperar-em-papagovas-ref-1860",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "observed",
       "observation": {
         "title": "Moradia T3 para remodelar com anexo T0 pronto habitar naLourinhã.",
@@ -177,125 +177,125 @@ const RefreshStatus = {
         "sourceURL": "https://nestenn.pt/moradia-por-recuperar-em-papagovas-ref-1860",
         "imageURL": "",
         "method": "public-page / nestenn",
-        "contentHash": "ac8daca6b9f3b6b5d540ac0dccd60f4f0131340ac3a3d85d51c18aba787ee8da"
+        "contentHash": "24e4b95b0b4667f0c06dc471d45eca279c818af8b50e4d577834428a69d3a051"
       }
     },
     {
       "id": "agency-8a641948b7f57d",
       "sourceURL": "https://www.acertosemedidas.pt/imovel/moradia-t4-lourinha/26303232",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-9af91680c31c20",
       "sourceURL": "https://www.medipred.pt/imovel/apartamento-t1-baixa-da-banheira/24448450",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-b56f3e87368cc2",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t3-3-piso-a-necessitar-de-obras-localizado-perto-da-estacao-comboios-da-amadora/24425675",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-b69d38ead3ce45",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t2-3-piso-para-remodelar-localizado-perto-do-centro-de-setubal/23644467",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-c18a272379c393",
       "sourceURL": "https://www.oestesolucoes.com.pt/imovel/moradia-t3-no-concelho-de-torres-vedras/24909183",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-c6bc4d69f61226",
       "sourceURL": "https://www.medipred.pt/imovel/lote-de-329-m-com-moradia-para-recuperar-sao-sebastiao-de-guerreiros-loures/25813712",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-e1d673c826ac6e",
       "sourceURL": "https://www.medipred.pt/imovel/apartamento-t1-com-quintal-totalmente-remodelado-barreiro/26840990",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-e280d888355ce7",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t2-2-piso-a-necessitar-de-algumas-obras-no-centro-do-carregado/24521303",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-e7e4f7d7987a9b",
       "sourceURL": "https://www.medipred.pt/imovel/apartamento-t1-totalmente-remodelado-com-quintal-28-m/26840990",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-ef0fa5902642d0",
       "sourceURL": "https://www.oestesolucoes.com.pt/imovel/casa-antiga-para-recuperar-centro-historico-da-lourinha/21479661",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-f53b139753f70a",
       "sourceURL": "https://www.medipred.pt/imovel/ruina-com-170-m2-em-terreno-com-460-m2-arneiros-ventosa-tvd/25381290",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-ff59b536e95a24",
       "sourceURL": "https://www.mciimobiliaria.pt/imovel/apartamento-t3-com-3-parqueamentos-necessita-algumas-remodelacoes-perto-estacao-fertagus/23499159",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "agency-ffb2a0d439593f",
       "sourceURL": "https://www.oestesolucoes.com.pt/imovel/casa-para-reabilitar-na-zona-historica-da-lourinha/22126165",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "land-226615caaf8e79",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/terreno-com-vista-mar-a-1-minuto-a-pe-da-praia-da-assenta/26935737",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "land-237b0167116954",
       "sourceURL": "https://www.imomelides.com/pt/propriedade/66-melides-terreno-com-vista-ao-mar",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "observed",
       "observation": {
         "title": "Melides, terreno com vista ao mar",
@@ -317,7 +317,7 @@ const RefreshStatus = {
     {
       "id": "land-29411935",
       "sourceURL": "https://www.idealista.pt/imovel/29411935/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -325,7 +325,7 @@ const RefreshStatus = {
     {
       "id": "land-31415263",
       "sourceURL": "https://www.idealista.pt/imovel/31415263/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -333,7 +333,7 @@ const RefreshStatus = {
     {
       "id": "land-31424804",
       "sourceURL": "https://www.idealista.pt/imovel/31424804/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -341,7 +341,7 @@ const RefreshStatus = {
     {
       "id": "land-32068022",
       "sourceURL": "https://www.idealista.pt/imovel/32068022/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -349,7 +349,7 @@ const RefreshStatus = {
     {
       "id": "land-32077224",
       "sourceURL": "https://www.idealista.pt/imovel/32077224/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -357,7 +357,7 @@ const RefreshStatus = {
     {
       "id": "land-32127944",
       "sourceURL": "https://www.idealista.pt/imovel/32127944/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -365,7 +365,7 @@ const RefreshStatus = {
     {
       "id": "land-32267492",
       "sourceURL": "https://www.idealista.pt/imovel/32267492/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -373,7 +373,7 @@ const RefreshStatus = {
     {
       "id": "land-32465277",
       "sourceURL": "https://www.idealista.pt/imovel/32465277/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -381,7 +381,7 @@ const RefreshStatus = {
     {
       "id": "land-32565217",
       "sourceURL": "https://www.idealista.pt/imovel/32565217/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -389,7 +389,7 @@ const RefreshStatus = {
     {
       "id": "land-33164220",
       "sourceURL": "https://www.idealista.pt/imovel/33164220/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -397,7 +397,7 @@ const RefreshStatus = {
     {
       "id": "land-33206361",
       "sourceURL": "https://www.idealista.pt/imovel/33206361/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -405,7 +405,7 @@ const RefreshStatus = {
     {
       "id": "land-33243646",
       "sourceURL": "https://www.idealista.pt/imovel/33243646/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -413,7 +413,7 @@ const RefreshStatus = {
     {
       "id": "land-33545362",
       "sourceURL": "https://www.idealista.pt/imovel/33545362/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -421,7 +421,7 @@ const RefreshStatus = {
     {
       "id": "land-33859005",
       "sourceURL": "https://www.idealista.pt/imovel/33859005/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -429,7 +429,7 @@ const RefreshStatus = {
     {
       "id": "land-34053072",
       "sourceURL": "https://www.idealista.pt/imovel/34053072/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -437,7 +437,7 @@ const RefreshStatus = {
     {
       "id": "land-34098930",
       "sourceURL": "https://www.idealista.pt/imovel/34098930/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -445,7 +445,7 @@ const RefreshStatus = {
     {
       "id": "land-34194709",
       "sourceURL": "https://www.idealista.pt/imovel/34194709/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -453,7 +453,7 @@ const RefreshStatus = {
     {
       "id": "land-34200758",
       "sourceURL": "https://www.idealista.pt/imovel/34200758/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -461,7 +461,7 @@ const RefreshStatus = {
     {
       "id": "land-34204824",
       "sourceURL": "https://www.idealista.pt/pro/mypropertygere-imobiliaria/imovel/34204824/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -469,7 +469,7 @@ const RefreshStatus = {
     {
       "id": "land-34566546",
       "sourceURL": "https://www.idealista.pt/imovel/34566546/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -477,7 +477,7 @@ const RefreshStatus = {
     {
       "id": "land-34571797",
       "sourceURL": "https://www.idealista.pt/imovel/34571797/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -485,7 +485,7 @@ const RefreshStatus = {
     {
       "id": "land-34631140",
       "sourceURL": "https://www.idealista.pt/imovel/34631140/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -493,7 +493,7 @@ const RefreshStatus = {
     {
       "id": "land-34647235",
       "sourceURL": "https://www.idealista.pt/imovel/34647235/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -501,7 +501,7 @@ const RefreshStatus = {
     {
       "id": "land-34647256",
       "sourceURL": "https://www.idealista.pt/imovel/34647256/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -509,7 +509,7 @@ const RefreshStatus = {
     {
       "id": "land-34729807",
       "sourceURL": "https://www.idealista.pt/imovel/34729807/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -517,7 +517,7 @@ const RefreshStatus = {
     {
       "id": "land-34737892",
       "sourceURL": "https://www.idealista.pt/imovel/34737892/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -525,7 +525,7 @@ const RefreshStatus = {
     {
       "id": "land-34766539",
       "sourceURL": "https://www.idealista.pt/imovel/34766539/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -533,7 +533,7 @@ const RefreshStatus = {
     {
       "id": "land-34851294",
       "sourceURL": "https://www.idealista.pt/imovel/34851294/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -541,7 +541,7 @@ const RefreshStatus = {
     {
       "id": "land-34885485",
       "sourceURL": "https://www.idealista.pt/imovel/34885485/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -549,7 +549,7 @@ const RefreshStatus = {
     {
       "id": "land-34891179",
       "sourceURL": "https://www.idealista.pt/imovel/34891179/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -557,7 +557,7 @@ const RefreshStatus = {
     {
       "id": "land-34902700",
       "sourceURL": "https://www.idealista.pt/pro/imomelides/imovel/34902700/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -565,7 +565,7 @@ const RefreshStatus = {
     {
       "id": "land-34955330",
       "sourceURL": "https://www.idealista.pt/imovel/34955330/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -573,7 +573,7 @@ const RefreshStatus = {
     {
       "id": "land-34977116",
       "sourceURL": "https://www.idealista.pt/imovel/34977116/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -581,7 +581,7 @@ const RefreshStatus = {
     {
       "id": "land-35009406",
       "sourceURL": "https://www.idealista.pt/imovel/35009406/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -589,7 +589,7 @@ const RefreshStatus = {
     {
       "id": "land-35049927",
       "sourceURL": "https://www.idealista.pt/imovel/35049927/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -597,7 +597,7 @@ const RefreshStatus = {
     {
       "id": "land-35061215",
       "sourceURL": "https://www.idealista.pt/imovel/35061215/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -605,7 +605,7 @@ const RefreshStatus = {
     {
       "id": "land-35099207",
       "sourceURL": "https://www.idealista.pt/imovel/35099207/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -613,7 +613,7 @@ const RefreshStatus = {
     {
       "id": "land-35125364",
       "sourceURL": "https://www.idealista.pt/imovel/35125364/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -621,7 +621,7 @@ const RefreshStatus = {
     {
       "id": "land-35138277",
       "sourceURL": "https://www.idealista.pt/imovel/35138277/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -629,7 +629,7 @@ const RefreshStatus = {
     {
       "id": "land-35183313",
       "sourceURL": "https://www.idealista.pt/imovel/35183313/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -637,7 +637,7 @@ const RefreshStatus = {
     {
       "id": "land-35185798",
       "sourceURL": "https://www.idealista.pt/imovel/35185798/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -645,7 +645,7 @@ const RefreshStatus = {
     {
       "id": "land-35242132",
       "sourceURL": "https://www.idealista.pt/imovel/35242132/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -653,7 +653,7 @@ const RefreshStatus = {
     {
       "id": "land-35281476",
       "sourceURL": "https://www.idealista.pt/imovel/35281476/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -661,7 +661,7 @@ const RefreshStatus = {
     {
       "id": "land-35317279",
       "sourceURL": "https://www.idealista.pt/imovel/35317279/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -669,7 +669,7 @@ const RefreshStatus = {
     {
       "id": "land-35335403",
       "sourceURL": "https://www.idealista.pt/imovel/35335403/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -677,7 +677,7 @@ const RefreshStatus = {
     {
       "id": "land-35342696",
       "sourceURL": "https://www.idealista.pt/imovel/35342696/",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "Advert HTTP 403",
       "httpStatus": 403
@@ -685,23 +685,23 @@ const RefreshStatus = {
     {
       "id": "land-70e6d327c364c7",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/exclusivo-west-life-terreno-rustico-de-4810m2-com-poco-e-fantastica-vista-mar-mafra/26380685",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "land-a9e8a24c00e931",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/terreno-urbano-com-vista-mar-exclusivo-west-life-marvao/26609425",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "land-be0aa23194da36",
       "sourceURL": "https://www.imomelides.com/pt/propriedade/73-melides-terreno-com-vista-ao-mar",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "observed",
       "observation": {
         "title": "Melides, terreno com vista ao mar",
@@ -723,7 +723,7 @@ const RefreshStatus = {
     {
       "id": "land-cc1003083",
       "sourceURL": "https://casacerta.pt/imovel/1003083/terreno-para-venda-em-mafra",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "robots HTTP 403",
       "httpStatus": null
@@ -731,31 +731,31 @@ const RefreshStatus = {
     {
       "id": "land-dad215d8bbbca1",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/terreno-de-11398m2-com-projeto-aprovado-para-hotel-de-charmeboutique-hotel-vista-mar-soberba-ericeir/23006890",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "land-era130250026",
       "sourceURL": "https://www.netanuncio.pt/Terreno/Lisboa%2CLourinha/tem-Vista-para-Campo%2CVista-para-Mar%2CEscola%2CTransportes-Publicos/?UID=5cbd58bb-dfcd-11ef-a463-060000000052",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "robots HTTP 500",
+      "error": "robots unavailable: The read operation timed out",
       "httpStatus": null
     },
     {
       "id": "land-ff75689b147063",
       "sourceURL": "https://www.westlifeimobiliaria.com/imovel/moradia-t4-num-lote-de-8400m2-vista-mar-e-amplo-terreno-rustico-com-otima-exposicao-solar-lourinha/23310946",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
-      "error": "Advert HTTP 500",
-      "httpStatus": 500
+      "error": "The read operation timed out",
+      "httpStatus": null
     },
     {
       "id": "land-iad136815",
       "sourceURL": "https://www.iadportugal.pt/anuncio/terreno-venda-ericeira-183m2/r136815",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "observed",
       "observation": {
         "title": "Terreno (novo) para venda  183 m² Ericeira",
@@ -771,13 +771,13 @@ const RefreshStatus = {
         "sourceURL": "https://www.iadportugal.pt/anuncio/terreno-venda-ericeira-183m2/r136815",
         "imageURL": "",
         "method": "public-page / schema",
-        "contentHash": "ff0775936fa64abf189a47b0192856c7110178ead442f5888f6e9bc1d1119118"
+        "contentHash": "fb232658f1481cab4ca6d9bbf56487aa12fcfe50502c977a93d31c835f1ed2ef"
       }
     },
     {
       "id": "land-iv19046900",
       "sourceURL": "https://www.imovirtual.com/pt/anuncio/lote-de-998m2-com-projeto-de-autor-e-vista-mar-oeiras-ID1hUY4",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "removed",
       "error": "Advert HTTP 404",
       "httpStatus": 404
@@ -785,7 +785,7 @@ const RefreshStatus = {
     {
       "id": "land-iv19073309",
       "sourceURL": "https://www.imovirtual.com/pt/anuncio/excelente-lote-de-terreno-urbano-com-vista-para-o-mar-ID1i1Q1",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "observed",
       "observation": {
         "title": "Excelente Lote de Terreno Urbano com Vista para o Mar",
@@ -801,13 +801,13 @@ const RefreshStatus = {
         "sourceURL": "https://www.imovirtual.com/pt/anuncio/excelente-lote-de-terreno-urbano-com-vista-para-o-mar-ID1i1Q1",
         "imageURL": "",
         "method": "public-page / schema",
-        "contentHash": "136487cd8f2f4615349e9163c855b0d54898a08686b70afc31a72968ebd3be62"
+        "contentHash": "052562d9ffbe19c188ee056662acd10c7dc1ac546e598e209c9f4e3ad7708309"
       }
     },
     {
       "id": "land-iv19182944",
       "sourceURL": "https://www.imovirtual.com/pt/anuncio/terreno-rustico-com-4-625-m-vista-mar-baleia-carvoeira-mafra-ID1iumk",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "removed",
       "error": "Advert HTTP 410",
       "httpStatus": 410
@@ -815,7 +815,7 @@ const RefreshStatus = {
     {
       "id": "land-iv19258147",
       "sourceURL": "https://www.imovirtual.com/pt/anuncio/terreno-com-vista-mar-em-sao-francisco-da-serra-ID1iNWh",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "observed",
       "observation": {
         "title": "Terreno com vista mar em São Francisco da Serra",
@@ -831,20 +831,20 @@ const RefreshStatus = {
         "sourceURL": "https://www.imovirtual.com/pt/anuncio/terreno-com-vista-mar-em-sao-francisco-da-serra-ID1iNWh",
         "imageURL": "",
         "method": "public-page / schema",
-        "contentHash": "43ccaf7b487e692a7743a7938d3f5bca809a57c7f04b0987a4709b0bb79615bc"
+        "contentHash": "682fdfa926c2ca8bc6e1235fafc61bdcad6a734a4f167bab53f2235ed4f00475"
       }
     },
     {
       "id": "land-kw55379",
       "sourceURL": "https://www.kwportugal.pt/pt/Imovel/Venda/Terreno/Lisboa/Mafra/Santo-Isidoro/55379",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "needs-review",
       "error": "Structured listing URL does not match requested advert"
     },
     {
       "id": "land-rm1206119456",
       "sourceURL": "https://remax.pt/pt/imoveis/venda-terreno-toeiras-porto-salvo/120611945-6",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "removed",
       "error": "Advert HTTP 404",
       "httpStatus": 404
@@ -852,7 +852,7 @@ const RefreshStatus = {
     {
       "id": "land-rm121011438132",
       "sourceURL": "https://remax.pt/pt/imoveis/venda-terreno-tmafra-igreja-nova-e-cheleiros/121011438-132",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "removed",
       "error": "Advert HTTP 404",
       "httpStatus": 404
@@ -860,7 +860,7 @@ const RefreshStatus = {
     {
       "id": "land-rm12344130537",
       "sourceURL": "https://www.remax.pt/pt/imoveis/venda-terreno-tgrandola-carvalhal/123441305-37",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "robots unavailable: Cross-host redirect refused",
       "httpStatus": null
@@ -868,7 +868,7 @@ const RefreshStatus = {
     {
       "id": "land-rm12587111524",
       "sourceURL": "https://remax.pt/pt/imoveis/venda-terreno-ttorres-vedras-sao-pedro-da-cadeira/125871115-24",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "observed",
       "observation": {
         "title": "Terreno em Torres Vedras com visita virtual",
@@ -884,13 +884,13 @@ const RefreshStatus = {
         "sourceURL": "https://remax.pt/pt/imoveis/venda-terreno-ttorres-vedras-sao-pedro-da-cadeira/125871115-24",
         "imageURL": "https://i.maxwork.pt/ds-l/listings/12587/7083762/d90efdb8-4f65-44ee-bc1c-a1af0f35d4d2.jpg",
         "method": "public-page / schema",
-        "contentHash": "054dd6c2e548ceec2bb2961c7530f70269d4e3933e56b370c72ebed93ab9505a"
+        "contentHash": "ea98712976a9b6710c9f84a0354e8212d847604181a0d5e166334a82dfdf623d"
       }
     },
     {
       "id": "land-veigas642137",
       "sourceURL": "https://www.veigas.eu/pt/detalhe-propriedade/terreno-vista-mar-lourinha-ribamar-agricultura/642137",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "status": "unavailable",
       "error": "robots HTTP 406",
       "httpStatus": null
@@ -899,168 +899,168 @@ const RefreshStatus = {
   "discovery": [
     {
       "sourceURL": "https://nestenn.pt/apartamento-t2-com-duas-suites-e-duas-varandas-no-centro-de-caldas-da-rainha-ref-1883",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "Municipality not established from title/address/URL"
     },
     {
       "sourceURL": "https://nestenn.pt/apartamento-t2-em-praia-da-areia-branca-com-piscina-ref-1884",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "No renovation evidence in the listing description"
     },
     {
       "sourceURL": "https://nestenn.pt/apartamento-t3-duplex-na-praia-da-areia-branca-ref-1899",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "No renovation evidence in the listing description"
     },
     {
       "sourceURL": "https://nestenn.pt/moradia-com-vista-para-o-mar-4-suites-e-piscina-aquecida-na-lourinha-ref-1869",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "No renovation evidence in the listing description"
     },
     {
       "sourceURL": "https://nestenn.pt/moradia-isolada-t5-com-piscina-e-garagem-em-caldas-da-rainha-ref-1902",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "Municipality not established from title/address/URL"
     },
     {
       "sourceURL": "https://nestenn.pt/moradia-nova-e-independente-com-piscina-em-moledo-lourinha-ref-1900",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "No renovation evidence in the listing description"
     },
     {
-      "sourceURL": "https://nestenn.pt/moradia-t-3-em-miragaia-lourinha-ref-1879",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "sourceURL": "https://nestenn.pt/moradia-t3-com-piscina-privada-2-suites-e-garagem-em-abelheira-ref-1894",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "No renovation evidence in the listing description"
     },
     {
-      "sourceURL": "https://nestenn.pt/moradia-t-4-vista-campo-em-torres-vedras-ref-1880",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "sourceURL": "https://nestenn.pt/moradia-t3-com-vista-para-o-mar-e-piscina-aquecida-em-ribamar-lourinha-ref-1890",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "No renovation evidence in the listing description"
     },
     {
-      "sourceURL": "https://nestenn.pt/moradia-t3-com-garagem-e-3-varandas-perto-de-lourinha-ref-1868",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "sourceURL": "https://nestenn.pt/moradia-t3-em-construcao-com-piscina-e-2-suites-na-lourinha-ref-1889",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "No renovation evidence in the listing description"
     },
     {
       "sourceURL": "https://nestenn.pt/moradia-t3-em-construcao-em-lourinha-com-piscina-e-garagem-ref-1893",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "No renovation evidence in the listing description"
     },
     {
       "sourceURL": "https://nestenn.pt/moradia-t3-no-bombarral-ref-1897",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "Municipality not established from title/address/URL"
     },
     {
       "sourceURL": "https://nestenn.pt/moradia-t4-com-garagem-e-espaco-exterior-ref-1885",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "No renovation evidence in the listing description"
     },
     {
       "sourceURL": "https://nestenn.pt/moradia-t4-com-piscina-e-vista-para-o-campo-e-serra-no-bombarral-ref-1896",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "Municipality not established from title/address/URL"
     },
     {
       "sourceURL": "https://nestenn.pt/moradia-t4-na-zona-do-bombarral-ref-1887",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "Municipality not established from title/address/URL"
     },
     {
       "sourceURL": "https://nestenn.pt/moradia-t4-proxima-da-praia-ref-1898",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "Municipality not established from title/address/URL"
     },
     {
       "sourceURL": "https://nestenn.pt/terreno-com-projecto-em-portela-da-vila-ref-1881",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "Nestenn LourinhÃ£",
       "status": "rejected",
       "reason": "Municipality not established from title/address/URL"
     },
     {
       "sourceURL": "https://www.imomelides.com/pt/propriedade/45-o-terreno-do-trucho-santa-cruz",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "ImoMelides",
       "status": "rejected",
       "reason": "No explicit sea-view evidence (beach proximity is insufficient)"
     },
     {
       "sourceURL": "https://www.imomelides.com/pt/propriedade/52-terreno-com-vista-ao-mar",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "ImoMelides",
       "status": "rejected",
       "reason": "Municipality not established from title/address/URL"
     },
     {
       "sourceURL": "https://www.imomelides.com/pt/propriedade/69-terreno-grande-na-cima-das-serras-melides",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "ImoMelides",
       "status": "rejected",
       "reason": "No explicit sea-view evidence (beach proximity is insufficient)"
     },
     {
       "sourceURL": "https://www.imomelides.com/pt/propriedade/75-terreno-para-construir-uma-residenia-em-melides-com-vista-ao-mar",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "ImoMelides",
       "status": "rejected",
       "reason": "Projected-only view requires review"
     },
     {
       "sourceURL": "https://www.imomelides.com/pt/propriedade/80-terreno-emblematico-no-coracao-de-grandola",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "ImoMelides",
       "status": "rejected",
       "reason": "No explicit sea-view evidence (beach proximity is insufficient)"
     },
     {
       "sourceURL": "https://www.imomelides.com/pt/propriedade/84-terreno-para-proejecto-turistico-melide",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "ImoMelides",
       "status": "rejected",
       "reason": "Municipality not established from title/address/URL"
     },
     {
       "sourceURL": "https://www.imomelides.com/pt/propriedade/90-terrenos-na-praia",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "ImoMelides",
       "status": "rejected",
       "reason": "Municipality not established from title/address/URL"
     },
     {
       "sourceURL": "https://www.imomelides.com/pt/propriedade/91-terreno-urbano-apto-para-construccao",
-      "checkedAt": "2026-12-15T05:14:30Z",
+      "checkedAt": "2026-12-16T03:46:04Z",
       "agency": "ImoMelides",
       "status": "rejected",
       "reason": "Municipality not established from title/address/URL"
@@ -1108,11 +1108,11 @@ const RefreshStatus = {
       "discoveryErrors": [
         {
           "url": "https://www.acertosemedidas.pt/sitemap-pt-pt.xml",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         },
         {
           "url": "https://www.acertosemedidas.pt/imoveis",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         }
       ]
     },
@@ -1127,11 +1127,11 @@ const RefreshStatus = {
       "discoveryErrors": [
         {
           "url": "https://www.atlanticorealestate.com/sitemap-pt-pt.xml",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         },
         {
           "url": "https://www.atlanticorealestate.com/imoveis",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         }
       ]
     },
@@ -1196,11 +1196,11 @@ const RefreshStatus = {
       "discoveryErrors": [
         {
           "url": "https://www.mciimobiliaria.pt/sitemap-pt-pt.xml",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         },
         {
           "url": "https://www.mciimobiliaria.pt/imoveis",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         }
       ]
     },
@@ -1215,11 +1215,11 @@ const RefreshStatus = {
       "discoveryErrors": [
         {
           "url": "https://www.medipred.pt/sitemap-pt-pt.xml",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         },
         {
           "url": "https://www.medipred.pt/imoveis",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         }
       ]
     },
@@ -1244,11 +1244,11 @@ const RefreshStatus = {
       "discoveryErrors": [
         {
           "url": "https://www.oestesolucoes.com.pt/sitemap-pt-pt.xml",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         },
         {
           "url": "https://www.oestesolucoes.com.pt/imoveis",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         }
       ]
     },
@@ -1263,11 +1263,11 @@ const RefreshStatus = {
       "discoveryErrors": [
         {
           "url": "https://www.oraescolha.pt/sitemap-pt-pt.xml",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         },
         {
           "url": "https://www.oraescolha.pt/imoveis",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         }
       ]
     },
@@ -1282,11 +1282,11 @@ const RefreshStatus = {
       "discoveryErrors": [
         {
           "url": "https://www.ptcasas.pt/sitemap-pt-pt.xml",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         },
         {
           "url": "https://www.ptcasas.pt/imoveis",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         }
       ]
     },
@@ -1330,93 +1330,22 @@ const RefreshStatus = {
       "discoveryErrors": [
         {
           "url": "https://www.westlifeimobiliaria.com/sitemap-pt-pt.xml",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         },
         {
           "url": "https://www.westlifeimobiliaria.com/imoveis/terrenos",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         },
         {
           "url": "https://www.westlifeimobiliaria.com/imoveis/moradias",
-          "error": "Advert HTTP 500"
+          "error": "The read operation timed out"
         }
       ]
     }
   ],
-  "runURL": "https://github.com/Bomaguiar/tejo-scout/actions/runs/49469297176",
-  "availabilityChanges": [
-    {
-      "id": "agency-8a641948b7f57d",
-      "from": "advert-live",
-      "to": "unverified"
-    },
-    {
-      "id": "agency-ef0fa5902642d0",
-      "from": "advert-live",
-      "to": "unverified"
-    },
-    {
-      "id": "agency-ffb2a0d439593f",
-      "from": "advert-live",
-      "to": "unverified"
-    },
-    {
-      "id": "agency-c18a272379c393",
-      "from": "advert-live",
-      "to": "unverified"
-    },
-    {
-      "id": "agency-b69d38ead3ce45",
-      "from": "advert-live",
-      "to": "unverified"
-    },
-    {
-      "id": "agency-ff59b536e95a24",
-      "from": "advert-live",
-      "to": "unverified"
-    },
-    {
-      "id": "agency-e280d888355ce7",
-      "from": "advert-live",
-      "to": "unverified"
-    },
-    {
-      "id": "agency-493114487939b7",
-      "from": "advert-live",
-      "to": "unverified"
-    },
-    {
-      "id": "agency-9af91680c31c20",
-      "from": "advert-live",
-      "to": "unverified"
-    },
-    {
-      "id": "agency-c6bc4d69f61226",
-      "from": "advert-live",
-      "to": "unverified"
-    },
-    {
-      "id": "agency-1e997b94b3b2d5",
-      "from": "advert-live",
-      "to": "unverified"
-    },
-    {
-      "id": "agency-e7e4f7d7987a9b",
-      "from": "advert-live",
-      "to": "unverified"
-    },
-    {
-      "id": "agency-4d7d2e2da9cb5d",
-      "from": "advert-live",
-      "to": "unverified"
-    },
-    {
-      "id": "agency-22cde4cfed9672",
-      "from": "advert-live",
-      "to": "unverified"
-    }
-  ],
+  "runURL": "https://github.com/Bomaguiar/tejo-scout/actions/runs/49712624161",
+  "availabilityChanges": [],
   "inactive": 4,
-  "catalogUpdatedAt": "2026-12-15T05:14:30Z"
+  "catalogUpdatedAt": "2026-12-16T03:46:04Z"
 };
 if(typeof module!=='undefined')module.exports=RefreshStatus;
